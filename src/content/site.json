@@ -318,18 +318,19 @@
         "AJAX"
       ],
       "blurb": "A multi-role job portal: employers post jobs and move applicants through a hiring pipeline, recruiters place candidates for client companies, job seekers search and apply, and an admin moderates the platform. Use it per role (four portals) or as one platform with a single sign-in that works out who you are.\n\nA three-person team project in plain PHP and MySQL, with MVC folders and AJAX filtering. I built the employer and recruiter modules and did the integration and security work (prepared statements, CSRF protection).\n\nDemo accounts for every role are listed in the GitHub README.",
-      "image": "/uploads/projects/hirehub/02-employer-dashboard.webp",
+      "image": "/uploads/projects/hirehub/01-landing.webp",
       "certificateLink": "",
       "certificate": "",
       "gallery": [
-        "/uploads/projects/hirehub/01-landing.webp",
+        "/uploads/projects/hirehub/02-employer-dashboard.webp",
         "/uploads/projects/hirehub/03-employer-applications.webp",
         "/uploads/projects/hirehub/04-employer-analytics.webp",
         "/uploads/projects/hirehub/05-recruiter-dashboard.webp",
         "/uploads/projects/hirehub/06-recruiter-pipeline.webp",
         "/uploads/projects/hirehub/07-seeker-browse-jobs.webp",
         "/uploads/projects/hirehub/08-admin-dashboard.webp",
-        "/uploads/projects/hirehub/09-merged-sign-in.webp"
+        "/uploads/projects/hirehub/09-merged-sign-in.webp",
+        "/uploads/projects/hirehub/10-merged-sign-up.webp"
       ],
       "demo": "https://hirehub.infinityfreeapp.com/"
     },
